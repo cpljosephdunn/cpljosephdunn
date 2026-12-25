@@ -1,6 +1,6 @@
 <p align="center"> 
   
-  <img width="736" height="736" alt="0724bfd806b636a14cf47b7f78e06360" src="https://github.com/user-attachments/assets/185b792e-964d-4629-9a72-baeca5df2b4b" />
+  <img width="734" height="734" alt="c1cdd8ed216b89c17102506ab99ad960" src="https://github.com/user-attachments/assets/73b19399-8887-4ef3-98fc-ba3cfae2cd62" />
 
  ## JOSEPH DUNN
  ! 180
